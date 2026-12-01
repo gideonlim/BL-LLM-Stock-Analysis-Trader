@@ -33,11 +33,11 @@
   "realized_pnl_pct": 0.0,
   "r_multiple": 0.0,
   "holding_days": 0,
-  "max_favorable_excursion": 36.27,
+  "max_favorable_excursion": 37.11,
   "max_adverse_excursion": 33.94,
-  "mfe_pct": 0.0,
+  "mfe_pct": 2.32,
   "mae_pct": 6.42,
-  "mfe_date": "",
+  "mfe_date": "2026-12-01",
   "mae_date": "2026-11-20",
   "etd": 0.0,
   "etd_pct": 0.0,
@@ -71,6 +71,10 @@
     {
       "date": "2026-11-28",
       "price": 35.79
+    },
+    {
+      "date": "2026-12-01",
+      "price": 37.11
     }
   ],
   "status": "open",
