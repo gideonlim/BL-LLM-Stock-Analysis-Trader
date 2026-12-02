@@ -1,0 +1,131 @@
+{
+  "monitored_at": "2026-12-02T14:47:25",
+  "positions_checked": 8,
+  "orphaned": 6,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 4,
+  "alerts": [
+    {
+      "ticker": "AAPL",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "AAPL exceeded max hold period (10 days). P&L: -2.2%",
+      "action_taken": "Time-exit close: submitted",
+      "current_price": 350.995,
+      "entry_price": 358.73,
+      "pnl_pct": -2.16,
+      "timestamp": "2026-12-02T14:47:14"
+    },
+    {
+      "ticker": "ADP",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ADP missing stop loss leg. P&L: +0.2%",
+      "action_taken": "Reattached OCO: SL=$299.88, TP=$347.23",
+      "current_price": 315.66,
+      "entry_price": 315.032069,
+      "pnl_pct": 0.2,
+      "timestamp": "2026-12-02T14:47:15"
+    },
+    {
+      "ticker": "CI",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CI missing stop loss leg. P&L: +0.4%",
+      "action_taken": "Reattached OCO: SL=$257.91, TP=$298.63",
+      "current_price": 271.48,
+      "entry_price": 270.455938,
+      "pnl_pct": 0.38,
+      "timestamp": "2026-12-02T14:47:16"
+    },
+    {
+      "ticker": "CSX",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CSX missing stop loss leg. P&L: +6.7%",
+      "action_taken": "Reattached OCO: SL=$49.93, TP=$57.81",
+      "current_price": 52.555,
+      "entry_price": 49.253234,
+      "pnl_pct": 6.7,
+      "timestamp": "2026-12-02T14:47:17"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ELAN missing stop loss leg. P&L: +0.3%",
+      "action_taken": "Reattached OCO: SL=$25.54, TP=$29.57",
+      "current_price": 26.885,
+      "entry_price": 26.8,
+      "pnl_pct": 0.32,
+      "timestamp": "2026-12-02T14:47:18"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "ELAN exceeded max hold period (10 days). P&L: +0.3%",
+      "action_taken": "Time-exit close: submitted",
+      "current_price": 26.885,
+      "entry_price": 26.8,
+      "pnl_pct": 0.32,
+      "timestamp": "2026-12-02T14:47:19"
+    },
+    {
+      "ticker": "MP",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "MP missing stop loss leg. P&L: +11.1%",
+      "action_taken": "Reattached OCO: SL=$38.29, TP=$44.34",
+      "current_price": 40.31,
+      "entry_price": 36.27,
+      "pnl_pct": 11.14,
+      "timestamp": "2026-12-02T14:47:20"
+    },
+    {
+      "ticker": "MP",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "MP exceeded max hold period (10 days). P&L: +11.1%",
+      "action_taken": "Time-exit close: submitted",
+      "current_price": 40.31,
+      "entry_price": 36.27,
+      "pnl_pct": 11.14,
+      "timestamp": "2026-12-02T14:47:21"
+    },
+    {
+      "ticker": "NXT",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "NXT missing stop loss leg. P&L: +5.0%",
+      "action_taken": "Reattached OCO: SL=$74.1, TP=$85.8",
+      "current_price": 78.0,
+      "entry_price": 74.28,
+      "pnl_pct": 5.01,
+      "timestamp": "2026-12-02T14:47:22"
+    },
+    {
+      "ticker": "TT",
+      "type": "breakeven_stop",
+      "severity": "info",
+      "message": "TT up 3.9% \u2014 moving SL to breakeven $410.56 (was $385.21)",
+      "action_taken": "SL moved to breakeven $410.56",
+      "current_price": 426.645,
+      "entry_price": 410.562222,
+      "pnl_pct": 3.92,
+      "timestamp": "2026-12-02T14:47:23"
+    },
+    {
+      "ticker": "TT",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "TT exceeded max hold period (10 days). P&L: +3.9%",
+      "action_taken": "Time-exit close: submitted",
+      "current_price": 426.645,
+      "entry_price": 410.562222,
+      "pnl_pct": 3.92,
+      "timestamp": "2026-12-02T14:47:24"
+    }
+  ]
+}
