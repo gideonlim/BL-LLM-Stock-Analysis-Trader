@@ -1,0 +1,120 @@
+{
+  "monitored_at": "2026-12-02T12:36:18",
+  "positions_checked": 8,
+  "orphaned": 6,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "AAPL",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "AAPL exceeded max hold period (10 days). P&L: -2.0%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 351.49,
+      "entry_price": 358.73,
+      "pnl_pct": -2.02,
+      "timestamp": "2026-12-02T12:36:16"
+    },
+    {
+      "ticker": "ADP",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ADP missing stop loss leg. P&L: -0.8%",
+      "action_taken": "DRY RUN: would place OCO with SL=$296.83 and TP=$343.7",
+      "current_price": 312.455,
+      "entry_price": 315.032069,
+      "pnl_pct": -0.82,
+      "timestamp": "2026-12-02T12:36:16"
+    },
+    {
+      "ticker": "CI",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CI missing stop loss leg. P&L: -1.1%",
+      "action_taken": "DRY RUN: would place OCO with SL=$254.18 and TP=$294.32",
+      "current_price": 267.56,
+      "entry_price": 270.455938,
+      "pnl_pct": -1.07,
+      "timestamp": "2026-12-02T12:36:16"
+    },
+    {
+      "ticker": "CSX",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CSX missing stop loss leg. P&L: +5.7%",
+      "action_taken": "DRY RUN: would place OCO with SL=$49.46 and TP=$57.27",
+      "current_price": 52.06,
+      "entry_price": 49.253234,
+      "pnl_pct": 5.7,
+      "timestamp": "2026-12-02T12:36:17"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ELAN missing stop loss leg. P&L: -1.2%",
+      "action_taken": "DRY RUN: would place OCO with SL=$25.16 and TP=$29.13",
+      "current_price": 26.48,
+      "entry_price": 26.8,
+      "pnl_pct": -1.19,
+      "timestamp": "2026-12-02T12:36:17"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "ELAN exceeded max hold period (10 days). P&L: -1.2%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 26.48,
+      "entry_price": 26.8,
+      "pnl_pct": -1.19,
+      "timestamp": "2026-12-02T12:36:17"
+    },
+    {
+      "ticker": "MP",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "MP missing stop loss leg. P&L: +8.2%",
+      "action_taken": "DRY RUN: would place OCO with SL=$37.27 and TP=$43.15",
+      "current_price": 39.23,
+      "entry_price": 36.27,
+      "pnl_pct": 8.16,
+      "timestamp": "2026-12-02T12:36:17"
+    },
+    {
+      "ticker": "MP",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "MP exceeded max hold period (10 days). P&L: +8.2%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 39.23,
+      "entry_price": 36.27,
+      "pnl_pct": 8.16,
+      "timestamp": "2026-12-02T12:36:17"
+    },
+    {
+      "ticker": "NXT",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "NXT missing stop loss leg. P&L: +5.9%",
+      "action_taken": "DRY RUN: would place OCO with SL=$74.7 and TP=$86.49",
+      "current_price": 78.63,
+      "entry_price": 74.28,
+      "pnl_pct": 5.86,
+      "timestamp": "2026-12-02T12:36:18"
+    },
+    {
+      "ticker": "TT",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "TT exceeded max hold period (10 days). P&L: +1.4%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 416.465,
+      "entry_price": 410.562222,
+      "pnl_pct": 1.44,
+      "timestamp": "2026-12-02T12:36:18"
+    }
+  ]
+}
