@@ -33,16 +33,24 @@
   "realized_pnl_pct": 0.0,
   "r_multiple": 0.0,
   "holding_days": 0,
-  "max_favorable_excursion": 52.555,
+  "max_favorable_excursion": 52.7,
   "max_adverse_excursion": 49.253234,
-  "mfe_pct": 6.7,
+  "mfe_pct": 7.0,
   "mae_pct": 0.0,
   "mfe_date": "2026-12-02",
   "mae_date": "",
   "etd": 0.0,
   "etd_pct": 0.0,
   "edge_ratio": 0.0,
-  "sl_modifications": [],
+  "sl_modifications": [
+    {
+      "date": "2026-12-02T15:24:07",
+      "old_sl": 47.93,
+      "new_sl": 49.25,
+      "reason": "breakeven",
+      "price_at_modification": 52.7
+    }
+  ],
   "price_samples": [
     {
       "date": "2026-11-24",

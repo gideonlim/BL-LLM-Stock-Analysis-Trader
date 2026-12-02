@@ -1,0 +1,32 @@
+{
+  "monitored_at": "2026-12-02T15:24:08",
+  "positions_checked": 4,
+  "orphaned": 0,
+  "stale": 1,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "CSX",
+      "type": "breakeven_stop",
+      "severity": "info",
+      "message": "CSX up 7.0% \u2014 moving SL to breakeven $49.25 (was $47.93)",
+      "action_taken": "SL moved to breakeven $49.25",
+      "current_price": 52.7,
+      "entry_price": 49.253234,
+      "pnl_pct": 7.0,
+      "timestamp": "2026-12-02T15:24:06"
+    },
+    {
+      "ticker": "CSX",
+      "type": "stale_bracket",
+      "severity": "info",
+      "message": "CSX up 7.0% \u2014 tightening SL from $49.25 to $50.59 (Chandelier: HH=$52.70, ATR=1.06)",
+      "action_taken": "Failed to replace SL",
+      "current_price": 52.7,
+      "entry_price": 49.253234,
+      "pnl_pct": 7.0,
+      "timestamp": "2026-12-02T15:24:07"
+    }
+  ]
+}
