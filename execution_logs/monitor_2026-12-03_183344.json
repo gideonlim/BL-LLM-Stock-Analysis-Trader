@@ -1,0 +1,21 @@
+{
+  "monitored_at": "2026-12-03T18:33:44",
+  "positions_checked": 3,
+  "orphaned": 0,
+  "stale": 1,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "CSX",
+      "type": "stale_bracket",
+      "severity": "info",
+      "message": "CSX up 7.3% \u2014 tightening SL from $50.66 to $50.72 (Chandelier: HH=$52.85, ATR=1.06)",
+      "action_taken": "SL tightened to $50.72",
+      "current_price": 52.85,
+      "entry_price": 49.253234,
+      "pnl_pct": 7.3,
+      "timestamp": "2026-12-03T18:33:43"
+    }
+  ]
+}
