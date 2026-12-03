@@ -12,7 +12,7 @@
       "take_profit": NaN,
       "strategy": "ADX Trend Following",
       "composite_score": 36.65,
-      "holding_days": 8,
+      "holding_days": 9,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 3535.0,
@@ -28,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "SMA Crossover (10/50)",
       "composite_score": 35.58,
-      "holding_days": 8,
+      "holding_days": 9,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 2476.0,
@@ -44,7 +44,7 @@
       "take_profit": 5016.62,
       "strategy": "Bollinger Band Mean Reversion",
       "composite_score": 39.36,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 4845.0,
@@ -60,27 +60,11 @@
       "take_profit": 2433.53,
       "strategy": "MACD Crossover",
       "composite_score": 83.33,
-      "holding_days": 4,
+      "holding_days": 5,
       "confidence": "HIGH",
       "confidence_score": 6,
       "max_price": 1881.5,
       "min_price": 1757.0
-    },
-    {
-      "ticker": "4151.T",
-      "entry_date": "2026-11-29",
-      "entry_price": 2671.0,
-      "qty": NaN,
-      "notional": NaN,
-      "stop_loss": 2529.44,
-      "take_profit": 2883.34,
-      "strategy": "ADX Trend Following",
-      "composite_score": 52.81,
-      "holding_days": 2,
-      "confidence": "HIGH",
-      "confidence_score": 5,
-      "max_price": 2698.0,
-      "min_price": 2671.0
     },
     {
       "ticker": "3086.T",
@@ -92,11 +76,27 @@
       "take_profit": 3908.29,
       "strategy": "ADX Trend Following",
       "composite_score": 41.09,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 3235.0,
       "min_price": 3188.0
+    },
+    {
+      "ticker": "1721.T",
+      "entry_date": "2026-12-03",
+      "entry_price": NaN,
+      "qty": NaN,
+      "notional": NaN,
+      "stop_loss": NaN,
+      "take_profit": NaN,
+      "strategy": "ADX Trend Following",
+      "composite_score": 53.56,
+      "holding_days": 0,
+      "confidence": "HIGH",
+      "confidence_score": 5,
+      "max_price": NaN,
+      "min_price": NaN
     }
   ],
   "closed_trades": [
@@ -1491,6 +1491,18 @@
       "pnl": NaN,
       "pnl_pct": -0.59,
       "exit_reason": "exit_signal"
+    },
+    {
+      "ticker": "4151.T",
+      "strategy": "ADX Trend Following",
+      "entry_date": "2026-11-29",
+      "exit_date": "2026-12-03",
+      "entry_price": 2671.0,
+      "exit_price": 2698.0,
+      "qty": NaN,
+      "pnl": NaN,
+      "pnl_pct": 1.01,
+      "exit_reason": "exit_signal"
     }
   ],
   "equity_history": [
@@ -2821,7 +2833,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-03",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-02"
+  "last_run_date": "2026-12-03"
 }
