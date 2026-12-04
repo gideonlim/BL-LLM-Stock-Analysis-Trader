@@ -1,0 +1,21 @@
+{
+  "monitored_at": "2026-12-04T23:36:49",
+  "positions_checked": 2,
+  "orphaned": 0,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "CSX",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "CSX exceeded max hold period (10 days). P&L: +6.3%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 52.37,
+      "entry_price": 49.253234,
+      "pnl_pct": 6.33,
+      "timestamp": "2026-12-04T23:36:49"
+    }
+  ]
+}
