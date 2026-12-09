@@ -1,0 +1,98 @@
+{
+  "monitored_at": "2026-12-09T01:03:13",
+  "positions_checked": 9,
+  "orphaned": 8,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "ALLE",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ALLE missing stop loss leg. P&L: -2.9%",
+      "action_taken": "DRY RUN: would place OCO with SL=$178.64 and TP=$206.85",
+      "current_price": 188.045,
+      "entry_price": 193.609362,
+      "pnl_pct": -2.87,
+      "timestamp": "2026-12-09T01:03:11"
+    },
+    {
+      "ticker": "BBY",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "BBY missing stop loss leg. P&L: -4.7%",
+      "action_taken": "DRY RUN: would place OCO with SL=$96.67 and TP=$111.94",
+      "current_price": 101.76,
+      "entry_price": 106.759718,
+      "pnl_pct": -4.68,
+      "timestamp": "2026-12-09T01:03:11"
+    },
+    {
+      "ticker": "CHD",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CHD missing stop loss leg. P&L: -2.4%",
+      "action_taken": "DRY RUN: would place OCO with SL=$107.19 and TP=$124.11",
+      "current_price": 112.83,
+      "entry_price": 115.572414,
+      "pnl_pct": -2.37,
+      "timestamp": "2026-12-09T01:03:12"
+    },
+    {
+      "ticker": "CXT",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CXT missing stop loss leg. P&L: -3.8%",
+      "action_taken": "DRY RUN: would place OCO with SL=$52.8 and TP=$61.14",
+      "current_price": 55.58,
+      "entry_price": 57.75,
+      "pnl_pct": -3.76,
+      "timestamp": "2026-12-09T01:03:12"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ELAN missing stop loss leg. P&L: +2.6%",
+      "action_taken": "DRY RUN: would place OCO with SL=$26.87 and TP=$31.11",
+      "current_price": 28.28,
+      "entry_price": 27.564453,
+      "pnl_pct": 2.6,
+      "timestamp": "2026-12-09T01:03:12"
+    },
+    {
+      "ticker": "LSCC",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "LSCC missing stop loss leg. P&L: -4.4%",
+      "action_taken": "DRY RUN: would place OCO with SL=$131.94 and TP=$152.77",
+      "current_price": 138.88,
+      "entry_price": 145.3175,
+      "pnl_pct": -4.43,
+      "timestamp": "2026-12-09T01:03:13"
+    },
+    {
+      "ticker": "RGA",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "RGA missing stop loss leg. P&L: -1.4%",
+      "action_taken": "DRY RUN: would place OCO with SL=$255.5 and TP=$295.85",
+      "current_price": 268.95,
+      "entry_price": 272.72,
+      "pnl_pct": -1.38,
+      "timestamp": "2026-12-09T01:03:13"
+    },
+    {
+      "ticker": "SSB",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "SSB missing stop loss leg. P&L: -2.8%",
+      "action_taken": "DRY RUN: would place OCO with SL=$89.39 and TP=$103.5",
+      "current_price": 94.09,
+      "entry_price": 96.78781,
+      "pnl_pct": -2.79,
+      "timestamp": "2026-12-09T01:03:13"
+    }
+  ]
+}
