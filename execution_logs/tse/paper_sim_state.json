@@ -3,22 +3,6 @@
   "cash": NaN,
   "positions": [
     {
-      "ticker": "1812.T",
-      "entry_date": "2026-11-22",
-      "entry_price": 4399.0,
-      "qty": NaN,
-      "notional": NaN,
-      "stop_loss": 3987.25,
-      "take_profit": 5016.62,
-      "strategy": "Bollinger Band Mean Reversion",
-      "composite_score": 39.36,
-      "holding_days": 9,
-      "confidence": "HIGH",
-      "confidence_score": 4,
-      "max_price": 4845.0,
-      "min_price": 4399.0
-    },
-    {
       "ticker": "2801.T",
       "entry_date": "2026-11-25",
       "entry_price": 1881.5,
@@ -28,11 +12,11 @@
       "take_profit": 2433.53,
       "strategy": "MACD Crossover",
       "composite_score": 83.33,
-      "holding_days": 7,
+      "holding_days": 8,
       "confidence": "HIGH",
       "confidence_score": 6,
       "max_price": 1881.5,
-      "min_price": 1734.5
+      "min_price": 1699.0
     },
     {
       "ticker": "1721.T",
@@ -44,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "ADX Trend Following",
       "composite_score": 53.56,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": NaN,
@@ -60,11 +44,11 @@
       "take_profit": 8860.24,
       "strategy": "VWAP Trend",
       "composite_score": 66.15,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 6,
       "max_price": 7135.0,
-      "min_price": 7033.0
+      "min_price": 7031.0
     },
     {
       "ticker": "4503.T",
@@ -76,7 +60,7 @@
       "take_profit": 3436.95,
       "strategy": "52-Week High Momentum",
       "composite_score": 45.0,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "MEDIUM",
       "confidence_score": 3,
       "max_price": 2977.0,
@@ -92,11 +76,27 @@
       "take_profit": 4214.98,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 35.54,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 3850.0,
-      "min_price": 3850.0
+      "min_price": 3838.0
+    },
+    {
+      "ticker": "9202.T",
+      "entry_date": "2026-12-09",
+      "entry_price": 3242.0,
+      "qty": NaN,
+      "notional": NaN,
+      "stop_loss": 3141.82,
+      "take_profit": 3592.46,
+      "strategy": "PEAD Earnings Drift",
+      "composite_score": 28.41,
+      "holding_days": 0,
+      "confidence": "HIGH",
+      "confidence_score": 5,
+      "max_price": 3242.0,
+      "min_price": 3242.0
     }
   ],
   "closed_trades": [
@@ -1539,6 +1539,18 @@
       "pnl": NaN,
       "pnl_pct": -6.95,
       "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "1812.T",
+      "strategy": "Bollinger Band Mean Reversion",
+      "entry_date": "2026-11-22",
+      "exit_date": "2026-12-09",
+      "entry_price": 4399.0,
+      "exit_price": 4675.0,
+      "qty": NaN,
+      "pnl": NaN,
+      "pnl_pct": 6.27,
+      "exit_reason": "max_hold"
     }
   ],
   "equity_history": [
@@ -2893,7 +2905,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-09",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-08"
+  "last_run_date": "2026-12-09"
 }
