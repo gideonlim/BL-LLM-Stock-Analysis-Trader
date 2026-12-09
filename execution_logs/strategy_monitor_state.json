@@ -15,17 +15,17 @@
   },
   "ADX Trend Following": {
     "strategy": "ADX Trend Following",
-    "state": "ACTIVE",
+    "state": "CAUTION",
     "prev_state": "ACTIVE",
-    "rolling_sharpe": 0.3227,
-    "rolling_win_rate": 0.25,
+    "rolling_sharpe": 0.4076,
+    "rolling_win_rate": 0.4,
     "baseline_win_rate": 0.0,
-    "consec_losses": 1,
-    "mean_r": 0.07,
+    "consec_losses": 0,
+    "mean_r": 0.3325,
     "strategy_drawdown_pct": 1.95,
-    "closed_trades": 4,
-    "last_transition": "",
-    "note": "Insufficient trade history (4/5)"
+    "closed_trades": 5,
+    "last_transition": "2026-12-09T01:20:14",
+    "note": "rolling Sharpe 0.41 < 0.5"
   },
   "MACD Crossover": {
     "strategy": "MACD Crossover",
@@ -73,14 +73,14 @@
     "strategy": "VWAP Trend",
     "state": "ACTIVE",
     "prev_state": "ACTIVE",
-    "rolling_sharpe": -0.133,
-    "rolling_win_rate": 0.5,
+    "rolling_sharpe": 0.0894,
+    "rolling_win_rate": 0.6667,
     "baseline_win_rate": 0.0,
     "consec_losses": 0,
-    "mean_r": -0.19,
+    "mean_r": 0.0467,
     "strategy_drawdown_pct": 5.59,
-    "closed_trades": 2,
+    "closed_trades": 3,
     "last_transition": "",
-    "note": "Insufficient trade history (2/5)"
+    "note": "Insufficient trade history (3/5)"
   }
 }
