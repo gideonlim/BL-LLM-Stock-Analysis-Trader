@@ -1,23 +1,7 @@
 {
   "starting_equity": 50000.0,
-  "cash": 468.6537052679105,
+  "cash": 435.97625670462,
   "positions": [
-    {
-      "ticker": "DGE.L",
-      "entry_date": "2026-12-04",
-      "entry_price": 2047.0,
-      "qty": 4.4033,
-      "notional": 9013.58,
-      "stop_loss": 1986.0,
-      "take_profit": 2260.5,
-      "strategy": "VWAP Trend",
-      "composite_score": 64.54,
-      "holding_days": 3,
-      "confidence": "HIGH",
-      "confidence_score": 5,
-      "max_price": 2047.0,
-      "min_price": 2002.0
-    },
     {
       "ticker": "HSX.L",
       "entry_date": "2026-12-04",
@@ -28,7 +12,7 @@
       "take_profit": 2140.98,
       "strategy": "MACD Crossover",
       "composite_score": 61.01,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 2022.0,
@@ -44,7 +28,7 @@
       "take_profit": 2869.57,
       "strategy": "VWAP Trend",
       "composite_score": 37.37,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": 2701.7859,
@@ -60,43 +44,59 @@
       "take_profit": 619.82,
       "strategy": "VWAP Trend",
       "composite_score": 73.82,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 595.0,
-      "min_price": 588.2000122070312
+      "min_price": 587.2000122070312
     },
     {
-      "ticker": "ULVR.L",
-      "entry_date": "2026-12-08",
-      "entry_price": 5132.0,
-      "qty": 1.6627,
-      "notional": 8532.96,
-      "stop_loss": 4989.84,
-      "take_profit": 5558.47,
-      "strategy": "VWAP Trend",
-      "composite_score": 80.35,
-      "holding_days": 1,
-      "confidence": "HIGH",
-      "confidence_score": 5,
-      "max_price": 5132.0,
-      "min_price": 5078.0
-    },
-    {
-      "ticker": "BTRW.L",
-      "entry_date": "2026-12-09",
-      "entry_price": 297.0,
-      "qty": 29.9812,
-      "notional": 8904.42,
-      "stop_loss": 281.35,
-      "take_profit": 351.8,
-      "strategy": "VWAP Trend",
-      "composite_score": 75.82,
+      "ticker": "BLND.L",
+      "entry_date": "2026-12-10",
+      "entry_price": 424.4,
+      "qty": 20.5455,
+      "notional": 8719.53,
+      "stop_loss": 415.7,
+      "take_profit": 450.5,
+      "strategy": "ADX Trend Following",
+      "composite_score": 55.14,
       "holding_days": 0,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 297.0,
-      "min_price": 297.0
+      "max_price": 424.4,
+      "min_price": 424.4
+    },
+    {
+      "ticker": "SMIN.L",
+      "entry_date": "2026-12-10",
+      "entry_price": 2783.0,
+      "qty": 3.1331,
+      "notional": 8719.53,
+      "stop_loss": 2697.28,
+      "take_profit": 2997.29,
+      "strategy": "VWAP Trend",
+      "composite_score": 48.18,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 3,
+      "max_price": 2783.0,
+      "min_price": 2783.0
+    },
+    {
+      "ticker": "SBRY.L",
+      "entry_date": "2026-12-10",
+      "entry_price": 317.6,
+      "qty": 26.0817,
+      "notional": 8283.55,
+      "stop_loss": 305.98,
+      "take_profit": 340.85,
+      "strategy": "VWAP Trend",
+      "composite_score": 44.71,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 2,
+      "max_price": 317.6,
+      "min_price": 317.6
     }
   ],
   "closed_trades": [
@@ -1238,6 +1238,42 @@
       "qty": 29.3745,
       "pnl": 229.12,
       "pnl_pct": 2.64,
+      "exit_reason": "exit_signal"
+    },
+    {
+      "ticker": "DGE.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-10",
+      "entry_price": 2047.0,
+      "exit_price": 1986.0,
+      "qty": 4.4033,
+      "pnl": -268.6,
+      "pnl_pct": -2.98,
+      "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "ULVR.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-08",
+      "exit_date": "2026-12-10",
+      "entry_price": 5132.0,
+      "exit_price": 5045.0,
+      "qty": 1.6627,
+      "pnl": -144.65,
+      "pnl_pct": -1.7,
+      "exit_reason": "exit_signal"
+    },
+    {
+      "ticker": "BTRW.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-09",
+      "exit_date": "2026-12-10",
+      "entry_price": 297.0,
+      "exit_price": 285.3999938964844,
+      "qty": 29.9812,
+      "pnl": -347.78,
+      "pnl_pct": -3.91,
       "exit_reason": "exit_signal"
     }
   ],
@@ -2617,7 +2653,15 @@
       "num_positions": 6,
       "total_pnl": 2783.11,
       "total_pnl_pct": 5.57
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 52136.12,
+      "cash": 435.98,
+      "num_positions": 6,
+      "total_pnl": 2136.12,
+      "total_pnl_pct": 4.27
     }
   ],
-  "last_run_date": "2026-12-09"
+  "last_run_date": "2026-12-10"
 }
