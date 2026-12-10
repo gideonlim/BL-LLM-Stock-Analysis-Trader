@@ -1,0 +1,98 @@
+{
+  "monitored_at": "2026-12-10T10:28:30",
+  "positions_checked": 8,
+  "orphaned": 7,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "ADP",
+      "type": "breakeven_stop",
+      "severity": "info",
+      "message": "ADP up 2.2% \u2014 moving SL to breakeven $315.03 (was $306.15)",
+      "action_taken": "DRY RUN: would move SL to breakeven",
+      "current_price": 321.91,
+      "entry_price": 315.032069,
+      "pnl_pct": 2.18,
+      "timestamp": "2026-12-10T10:28:25"
+    },
+    {
+      "ticker": "CXT",
+      "type": "orphaned",
+      "severity": "critical",
+      "message": "CXT has NO protective orders (SL/TP legs missing). P&L: -3.0%, entry=$57.75, now=$56.03",
+      "action_taken": "DRY RUN: would place OCO with SL=$53.23 and TP=$61.63",
+      "current_price": 56.03,
+      "entry_price": 57.75,
+      "pnl_pct": -2.98,
+      "timestamp": "2026-12-10T10:28:26"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ELAN missing stop loss leg. P&L: +3.9%",
+      "action_taken": "DRY RUN: would place OCO with SL=$27.2 and TP=$31.49",
+      "current_price": 28.63,
+      "entry_price": 27.564453,
+      "pnl_pct": 3.87,
+      "timestamp": "2026-12-10T10:28:27"
+    },
+    {
+      "ticker": "LSCC",
+      "type": "orphaned",
+      "severity": "critical",
+      "message": "LSCC has NO protective orders (SL/TP legs missing). P&L: -4.0%, entry=$145.32, now=$139.44",
+      "action_taken": "DRY RUN: would place OCO with SL=$132.47 and TP=$153.38",
+      "current_price": 139.44,
+      "entry_price": 145.3175,
+      "pnl_pct": -4.04,
+      "timestamp": "2026-12-10T10:28:27"
+    },
+    {
+      "ticker": "RGA",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "RGA missing stop loss leg. P&L: -2.0%",
+      "action_taken": "DRY RUN: would place OCO with SL=$253.85 and TP=$293.93",
+      "current_price": 267.21,
+      "entry_price": 272.72,
+      "pnl_pct": -2.02,
+      "timestamp": "2026-12-10T10:28:28"
+    },
+    {
+      "ticker": "SNDK",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "SNDK missing stop loss leg. P&L: +4.3%",
+      "action_taken": "DRY RUN: would place OCO with SL=$89.57 and TP=$103.71",
+      "current_price": 94.28,
+      "entry_price": 90.36,
+      "pnl_pct": 4.34,
+      "timestamp": "2026-12-10T10:28:29"
+    },
+    {
+      "ticker": "SSB",
+      "type": "orphaned",
+      "severity": "critical",
+      "message": "SSB has NO protective orders (SL/TP legs missing). P&L: -3.9%, entry=$96.79, now=$93.06",
+      "action_taken": "DRY RUN: would place OCO with SL=$88.4 and TP=$102.36",
+      "current_price": 93.055,
+      "entry_price": 96.78781,
+      "pnl_pct": -3.86,
+      "timestamp": "2026-12-10T10:28:29"
+    },
+    {
+      "ticker": "VTR",
+      "type": "orphaned",
+      "severity": "critical",
+      "message": "VTR has NO protective orders (SL/TP legs missing). P&L: -0.4%, entry=$89.14, now=$88.80",
+      "action_taken": "DRY RUN: would place OCO with SL=$84.36 and TP=$97.68",
+      "current_price": 88.8,
+      "entry_price": 89.137928,
+      "pnl_pct": -0.38,
+      "timestamp": "2026-12-10T10:28:30"
+    }
+  ]
+}
