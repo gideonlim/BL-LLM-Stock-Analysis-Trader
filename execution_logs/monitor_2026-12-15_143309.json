@@ -1,0 +1,76 @@
+{
+  "monitored_at": "2026-12-15T14:33:09",
+  "positions_checked": 6,
+  "orphaned": 4,
+  "stale": 0,
+  "emergency": 1,
+  "actions_taken": 3,
+  "alerts": [
+    {
+      "ticker": "ADP",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "ADP exceeded max hold period (10 days). P&L: -2.7%",
+      "action_taken": "Time-exit close: submitted",
+      "current_price": 306.46,
+      "entry_price": 315.032069,
+      "pnl_pct": -2.72,
+      "timestamp": "2026-12-15T14:33:03"
+    },
+    {
+      "ticker": "CXT",
+      "type": "orphaned",
+      "severity": "critical",
+      "message": "CXT has NO protective orders (SL/TP legs missing). P&L: -6.9%, entry=$57.75, now=$53.79",
+      "action_taken": "Closed orphaned loser: submitted",
+      "current_price": 53.79,
+      "entry_price": 57.75,
+      "pnl_pct": -6.86,
+      "timestamp": "2026-12-15T14:33:05"
+    },
+    {
+      "ticker": "ELAN",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "ELAN has NO protective orders (SL/TP legs missing). P&L: +1.5%, entry=$27.56, now=$27.99",
+      "action_taken": "Reattached OCO: SL=$26.59, TP=$30.79",
+      "current_price": 27.99,
+      "entry_price": 27.564453,
+      "pnl_pct": 1.54,
+      "timestamp": "2026-12-15T14:33:06"
+    },
+    {
+      "ticker": "SNDK",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "SNDK missing stop loss leg. P&L: -3.1%",
+      "action_taken": "Reattached OCO: SL=$83.16, TP=$96.29",
+      "current_price": 87.54,
+      "entry_price": 90.36,
+      "pnl_pct": -3.12,
+      "timestamp": "2026-12-15T14:33:06"
+    },
+    {
+      "ticker": "SSB",
+      "type": "emergency_loss",
+      "severity": "critical",
+      "message": "SSB down -10.4% from entry ($96.79 -> $86.72) \u2014 exceeds emergency threshold (8.0%)",
+      "action_taken": "Emergency close: submitted",
+      "current_price": 86.715,
+      "entry_price": 96.78781,
+      "pnl_pct": -10.41,
+      "timestamp": "2026-12-15T14:33:08"
+    },
+    {
+      "ticker": "VTR",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "VTR has NO protective orders (SL/TP legs missing). P&L: +0.4%, entry=$89.14, now=$89.50",
+      "action_taken": "Reattached OCO: SL=$85.02, TP=$98.45",
+      "current_price": 89.5,
+      "entry_price": 89.137928,
+      "pnl_pct": 0.41,
+      "timestamp": "2026-12-15T14:33:08"
+    }
+  ]
+}
