@@ -1,6 +1,6 @@
 {
   "starting_equity": 50000.0,
-  "cash": 455.7387978352308,
+  "cash": 466.15982616175097,
   "positions": [
     {
       "ticker": "HSX.L",
@@ -12,7 +12,7 @@
       "take_profit": 2140.98,
       "strategy": "MACD Crossover",
       "composite_score": 61.01,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 2022.0,
@@ -28,7 +28,7 @@
       "take_profit": 2869.57,
       "strategy": "VWAP Trend",
       "composite_score": 37.37,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": 2701.7859,
@@ -44,27 +44,11 @@
       "take_profit": 619.82,
       "strategy": "VWAP Trend",
       "composite_score": 73.82,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 595.0,
-      "min_price": 582.0
-    },
-    {
-      "ticker": "BLND.L",
-      "entry_date": "2026-12-10",
-      "entry_price": 424.4,
-      "qty": 20.5455,
-      "notional": 8719.53,
-      "stop_loss": 415.7,
-      "take_profit": 450.5,
-      "strategy": "ADX Trend Following",
-      "composite_score": 55.14,
-      "holding_days": 2,
-      "confidence": "HIGH",
-      "confidence_score": 5,
-      "max_price": 428.3999938964844,
-      "min_price": 424.4
+      "min_price": 580.0
     },
     {
       "ticker": "SBRY.L",
@@ -76,10 +60,10 @@
       "take_profit": 340.85,
       "strategy": "VWAP Trend",
       "composite_score": 44.71,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "MEDIUM",
       "confidence_score": 2,
-      "max_price": 323.29998779296875,
+      "max_price": 324.6000061035156,
       "min_price": 317.6
     },
     {
@@ -92,11 +76,27 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
-      "min_price": 289.0
+      "min_price": 282.3999938964844
+    },
+    {
+      "ticker": "RIO.L",
+      "entry_date": "2026-12-16",
+      "entry_price": NaN,
+      "qty": NaN,
+      "notional": 8857.04,
+      "stop_loss": NaN,
+      "take_profit": NaN,
+      "strategy": "VWAP Trend",
+      "composite_score": 58.08,
+      "holding_days": 0,
+      "confidence": "HIGH",
+      "confidence_score": 4,
+      "max_price": NaN,
+      "min_price": NaN
     }
   ],
   "closed_trades": [
@@ -1286,6 +1286,18 @@
       "qty": 3.1331,
       "pnl": -40.73,
       "pnl_pct": -0.47,
+      "exit_reason": "exit_signal"
+    },
+    {
+      "ticker": "BLND.L",
+      "strategy": "ADX Trend Following",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-16",
+      "entry_price": 424.4,
+      "exit_price": 431.6000061035156,
+      "qty": 20.5455,
+      "pnl": 147.93,
+      "pnl_pct": 1.7,
       "exit_reason": "exit_signal"
     }
   ],
@@ -2689,7 +2701,15 @@
       "num_positions": 6,
       "total_pnl": 2139.41,
       "total_pnl_pct": 4.28
+    },
+    {
+      "date": "2026-12-16",
+      "equity": NaN,
+      "cash": 466.16,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-15"
+  "last_run_date": "2026-12-16"
 }
