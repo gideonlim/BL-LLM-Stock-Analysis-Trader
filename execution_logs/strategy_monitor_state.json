@@ -44,7 +44,7 @@
   "MACD Crossover": {
     "strategy": "MACD Crossover",
     "state": "SUSPENDED",
-    "prev_state": "CAUTION",
+    "prev_state": "SUSPENDED",
     "rolling_sharpe": -0.0123,
     "rolling_win_rate": 0.5714,
     "baseline_win_rate": 0.0,
