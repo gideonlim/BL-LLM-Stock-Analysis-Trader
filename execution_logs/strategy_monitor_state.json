@@ -31,15 +31,15 @@
     "strategy": "VWAP Trend",
     "state": "SUSPENDED",
     "prev_state": "SUSPENDED",
-    "rolling_sharpe": -0.6255,
-    "rolling_win_rate": 0.3,
+    "rolling_sharpe": -0.6653,
+    "rolling_win_rate": 0.2727,
     "baseline_win_rate": 0.0,
-    "consec_losses": 3,
-    "mean_r": -0.685,
-    "strategy_drawdown_pct": 33.54,
-    "closed_trades": 10,
+    "consec_losses": 4,
+    "mean_r": -0.67,
+    "strategy_drawdown_pct": 37.08,
+    "closed_trades": 11,
     "last_transition": "2026-12-11T07:38:20",
-    "note": "rolling Sharpe -0.63 < 0.0"
+    "note": "rolling Sharpe -0.67 < 0.0"
   },
   "MACD Crossover": {
     "strategy": "MACD Crossover",
