@@ -1,6 +1,6 @@
 {
   "starting_equity": 50000.0,
-  "cash": 466.15982616175097,
+  "cash": 423.7449643822938,
   "positions": [
     {
       "ticker": "HSX.L",
@@ -12,43 +12,11 @@
       "take_profit": 2140.98,
       "strategy": "MACD Crossover",
       "composite_score": 61.01,
-      "holding_days": 7,
+      "holding_days": 8,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 2022.0,
+      "max_price": 2040.0,
       "min_price": 1989.0
-    },
-    {
-      "ticker": "III.L",
-      "entry_date": "2026-12-04",
-      "entry_price": 2701.7859,
-      "qty": 3.1693,
-      "notional": 8562.9,
-      "stop_loss": 2589.94,
-      "take_profit": 2869.57,
-      "strategy": "VWAP Trend",
-      "composite_score": 37.37,
-      "holding_days": 7,
-      "confidence": "MEDIUM",
-      "confidence_score": 2,
-      "max_price": 2701.7859,
-      "min_price": 2617.0
-    },
-    {
-      "ticker": "NWG.L",
-      "entry_date": "2026-12-07",
-      "entry_price": 588.4,
-      "qty": 14.5832,
-      "notional": 8580.73,
-      "stop_loss": 567.45,
-      "take_profit": 619.82,
-      "strategy": "VWAP Trend",
-      "composite_score": 73.82,
-      "holding_days": 6,
-      "confidence": "HIGH",
-      "confidence_score": 4,
-      "max_price": 595.0,
-      "min_price": 580.0
     },
     {
       "ticker": "SBRY.L",
@@ -60,11 +28,11 @@
       "take_profit": 340.85,
       "strategy": "VWAP Trend",
       "composite_score": 44.71,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": 324.6000061035156,
-      "min_price": 317.6
+      "min_price": 308.5
     },
     {
       "ticker": "BTRW.L",
@@ -76,7 +44,7 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
@@ -92,11 +60,43 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
       "min_price": NaN
+    },
+    {
+      "ticker": "MNG.L",
+      "entry_date": "2026-12-17",
+      "entry_price": 306.8,
+      "qty": 27.6235,
+      "notional": 8474.9,
+      "stop_loss": 297.41,
+      "take_profit": 320.88,
+      "strategy": "Stochastic Oscillator",
+      "composite_score": 47.5,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 2,
+      "max_price": 306.8,
+      "min_price": 306.8
+    },
+    {
+      "ticker": "BATS.L",
+      "entry_date": "2026-12-17",
+      "entry_price": 4430.0,
+      "qty": 1.8174,
+      "notional": 8051.15,
+      "stop_loss": 4324.12,
+      "take_profit": 4800.79,
+      "strategy": "Stochastic Oscillator",
+      "composite_score": 39.0,
+      "holding_days": 0,
+      "confidence": "HIGH",
+      "confidence_score": 4,
+      "max_price": 4430.0,
+      "min_price": 4430.0
     }
   ],
   "closed_trades": [
@@ -1299,6 +1299,30 @@
       "pnl": 147.93,
       "pnl_pct": 1.7,
       "exit_reason": "exit_signal"
+    },
+    {
+      "ticker": "III.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-17",
+      "entry_price": 2701.7859,
+      "exit_price": 2589.94,
+      "qty": 3.1693,
+      "pnl": -354.47,
+      "pnl_pct": -4.14,
+      "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "NWG.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-07",
+      "exit_date": "2026-12-17",
+      "entry_price": 588.4,
+      "exit_price": 567.45,
+      "qty": 14.5832,
+      "pnl": -305.52,
+      "pnl_pct": -3.56,
+      "exit_reason": "stop_loss"
     }
   ],
   "equity_history": [
@@ -2709,7 +2733,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-17",
+      "equity": NaN,
+      "cash": 423.74,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-16"
+  "last_run_date": "2026-12-17"
 }
