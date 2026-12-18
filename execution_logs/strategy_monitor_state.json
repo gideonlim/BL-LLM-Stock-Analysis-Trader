@@ -1,17 +1,17 @@
 {
-  "Stochastic Oscillator": {
-    "strategy": "Stochastic Oscillator",
-    "state": "ACTIVE",
-    "prev_state": "ACTIVE",
-    "rolling_sharpe": 0.0,
-    "rolling_win_rate": 0.0,
+  "VWAP Trend": {
+    "strategy": "VWAP Trend",
+    "state": "SUSPENDED",
+    "prev_state": "SUSPENDED",
+    "rolling_sharpe": -0.6653,
+    "rolling_win_rate": 0.2727,
     "baseline_win_rate": 0.0,
-    "consec_losses": 1,
-    "mean_r": -0.02,
-    "strategy_drawdown_pct": 0.28,
-    "closed_trades": 1,
-    "last_transition": "",
-    "note": "Insufficient trade history (1/5)"
+    "consec_losses": 4,
+    "mean_r": -0.67,
+    "strategy_drawdown_pct": 37.08,
+    "closed_trades": 11,
+    "last_transition": "2026-12-11T07:38:20",
+    "note": "rolling Sharpe -0.67 < 0.0"
   },
   "ADX Trend Following": {
     "strategy": "ADX Trend Following",
@@ -27,44 +27,30 @@
     "last_transition": "2026-12-09T01:20:14",
     "note": "rolling Sharpe 0.41 < 0.5"
   },
-  "VWAP Trend": {
-    "strategy": "VWAP Trend",
-    "state": "SUSPENDED",
-    "prev_state": "SUSPENDED",
-    "rolling_sharpe": -0.6653,
-    "rolling_win_rate": 0.2727,
-    "baseline_win_rate": 0.0,
-    "consec_losses": 4,
-    "mean_r": -0.67,
-    "strategy_drawdown_pct": 37.08,
-    "closed_trades": 11,
-    "last_transition": "2026-12-11T07:38:20",
-    "note": "rolling Sharpe -0.67 < 0.0"
-  },
   "MACD Crossover": {
     "strategy": "MACD Crossover",
     "state": "SUSPENDED",
     "prev_state": "SUSPENDED",
-    "rolling_sharpe": -0.0123,
-    "rolling_win_rate": 0.5714,
+    "rolling_sharpe": -0.0523,
+    "rolling_win_rate": 0.5,
     "baseline_win_rate": 0.0,
     "consec_losses": 3,
-    "mean_r": 0.1671,
+    "mean_r": 0.1583,
     "strategy_drawdown_pct": 11.32,
-    "closed_trades": 7,
+    "closed_trades": 6,
     "last_transition": "2026-12-16T07:25:11",
-    "note": "rolling Sharpe -0.01 < 0.0"
+    "note": "rolling Sharpe -0.05 < 0.0"
   },
-  "52-Week High Momentum": {
-    "strategy": "52-Week High Momentum",
+  "Stochastic Oscillator": {
+    "strategy": "Stochastic Oscillator",
     "state": "ACTIVE",
     "prev_state": "ACTIVE",
     "rolling_sharpe": 0.0,
-    "rolling_win_rate": 1.0,
+    "rolling_win_rate": 0.0,
     "baseline_win_rate": 0.0,
-    "consec_losses": 0,
-    "mean_r": 0.44,
-    "strategy_drawdown_pct": 0.0,
+    "consec_losses": 1,
+    "mean_r": -0.02,
+    "strategy_drawdown_pct": 0.28,
     "closed_trades": 1,
     "last_transition": "",
     "note": "Insufficient trade history (1/5)"
@@ -82,5 +68,19 @@
     "closed_trades": 2,
     "last_transition": "",
     "note": "Insufficient trade history (2/5)"
+  },
+  "52-Week High Momentum": {
+    "strategy": "52-Week High Momentum",
+    "state": "ACTIVE",
+    "prev_state": "ACTIVE",
+    "rolling_sharpe": 0.0,
+    "rolling_win_rate": 1.0,
+    "baseline_win_rate": 0.0,
+    "consec_losses": 0,
+    "mean_r": 0.44,
+    "strategy_drawdown_pct": 0.0,
+    "closed_trades": 1,
+    "last_transition": "",
+    "note": "Insufficient trade history (1/5)"
   }
 }
