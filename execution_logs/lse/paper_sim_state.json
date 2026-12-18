@@ -1,6 +1,6 @@
 {
   "starting_equity": 50000.0,
-  "cash": 423.7449643822938,
+  "cash": 420.21128051911546,
   "positions": [
     {
       "ticker": "HSX.L",
@@ -12,27 +12,11 @@
       "take_profit": 2140.98,
       "strategy": "MACD Crossover",
       "composite_score": 61.01,
-      "holding_days": 8,
+      "holding_days": 9,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 2040.0,
+      "max_price": 2054.0,
       "min_price": 1989.0
-    },
-    {
-      "ticker": "SBRY.L",
-      "entry_date": "2026-12-10",
-      "entry_price": 317.6,
-      "qty": 26.0817,
-      "notional": 8283.55,
-      "stop_loss": 305.98,
-      "take_profit": 340.85,
-      "strategy": "VWAP Trend",
-      "composite_score": 44.71,
-      "holding_days": 4,
-      "confidence": "MEDIUM",
-      "confidence_score": 2,
-      "max_price": 324.6000061035156,
-      "min_price": 308.5
     },
     {
       "ticker": "BTRW.L",
@@ -44,11 +28,11 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
-      "min_price": 282.3999938964844
+      "min_price": 278.6986999511719
     },
     {
       "ticker": "RIO.L",
@@ -60,7 +44,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
@@ -76,10 +60,10 @@
       "take_profit": 320.88,
       "strategy": "Stochastic Oscillator",
       "composite_score": 47.5,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "MEDIUM",
       "confidence_score": 2,
-      "max_price": 306.8,
+      "max_price": 309.79998779296875,
       "min_price": 306.8
     },
     {
@@ -92,11 +76,27 @@
       "take_profit": 4800.79,
       "strategy": "Stochastic Oscillator",
       "composite_score": 39.0,
+      "holding_days": 1,
+      "confidence": "HIGH",
+      "confidence_score": 4,
+      "max_price": 4447.0,
+      "min_price": 4430.0
+    },
+    {
+      "ticker": "EZJ.L",
+      "entry_date": "2026-12-18",
+      "entry_price": 695.8,
+      "qty": 11.4746,
+      "notional": 7984.01,
+      "stop_loss": 685.36,
+      "take_profit": 727.11,
+      "strategy": "52-Week High Momentum",
+      "composite_score": 34.97,
       "holding_days": 0,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 4430.0,
-      "min_price": 4430.0
+      "max_price": 695.8,
+      "min_price": 695.8
     }
   ],
   "closed_trades": [
@@ -1322,6 +1322,18 @@
       "qty": 14.5832,
       "pnl": -305.52,
       "pnl_pct": -3.56,
+      "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "SBRY.L",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-10",
+      "exit_date": "2026-12-18",
+      "entry_price": 317.6,
+      "exit_price": 305.98,
+      "qty": 26.0817,
+      "pnl": -303.07,
+      "pnl_pct": -3.66,
       "exit_reason": "stop_loss"
     }
   ],
@@ -2741,7 +2753,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-18",
+      "equity": NaN,
+      "cash": 420.21,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-17"
+  "last_run_date": "2026-12-18"
 }
