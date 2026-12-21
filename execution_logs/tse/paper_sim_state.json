@@ -12,10 +12,10 @@
       "take_profit": 4214.98,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 35.54,
-      "holding_days": 8,
+      "holding_days": 9,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 3959.0,
+      "max_price": 4012.0,
       "min_price": 3831.0
     },
     {
@@ -28,10 +28,10 @@
       "take_profit": 5287.34,
       "strategy": "ADX Trend Following",
       "composite_score": 46.31,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 4983.0,
+      "max_price": 5146.0,
       "min_price": 4712.0
     },
     {
@@ -44,7 +44,7 @@
       "take_profit": 3119.47,
       "strategy": "VWAP Trend",
       "composite_score": 39.8,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 2771.0,
@@ -60,11 +60,11 @@
       "take_profit": 1812.18,
       "strategy": "52-Week High Momentum",
       "composite_score": 31.33,
-      "holding_days": 4,
+      "holding_days": 5,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 1586.0,
-      "min_price": 1564.0
+      "min_price": 1538.5
     },
     {
       "ticker": "8001.T",
@@ -76,27 +76,27 @@
       "take_profit": NaN,
       "strategy": "ADX Trend Following",
       "composite_score": 49.75,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": NaN,
       "min_price": NaN
     },
     {
-      "ticker": "5108.T",
-      "entry_date": "2026-12-20",
-      "entry_price": 4315.0,
+      "ticker": "1808.T",
+      "entry_date": "2026-12-21",
+      "entry_price": 2528.0,
       "qty": NaN,
       "notional": NaN,
-      "stop_loss": 4214.46,
-      "take_profit": 4616.62,
-      "strategy": "VWAP Trend",
-      "composite_score": 69.41,
+      "stop_loss": 2457.72,
+      "take_profit": 2633.42,
+      "strategy": "ADX Trend Following",
+      "composite_score": 58.57,
       "holding_days": 0,
       "confidence": "HIGH",
-      "confidence_score": 6,
-      "max_price": 4315.0,
-      "min_price": 4315.0
+      "confidence_score": 4,
+      "max_price": 2528.0,
+      "min_price": 2528.0
     }
   ],
   "closed_trades": [
@@ -1611,6 +1611,18 @@
       "pnl": NaN,
       "pnl_pct": NaN,
       "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "5108.T",
+      "strategy": "VWAP Trend",
+      "entry_date": "2026-12-20",
+      "exit_date": "2026-12-21",
+      "entry_price": 4315.0,
+      "exit_price": 4341.0,
+      "qty": NaN,
+      "pnl": NaN,
+      "pnl_pct": 0.6,
+      "exit_reason": "exit_signal"
     }
   ],
   "equity_history": [
@@ -3029,7 +3041,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-21",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-20"
+  "last_run_date": "2026-12-21"
 }
