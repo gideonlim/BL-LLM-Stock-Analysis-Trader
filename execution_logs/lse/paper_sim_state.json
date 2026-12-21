@@ -1,23 +1,7 @@
 {
   "starting_equity": 50000.0,
-  "cash": 420.21128051911546,
+  "cash": 482.7478840259555,
   "positions": [
-    {
-      "ticker": "HSX.L",
-      "entry_date": "2026-12-04",
-      "entry_price": 1997.0,
-      "qty": 4.5136,
-      "notional": 9013.58,
-      "stop_loss": 1955.86,
-      "take_profit": 2140.98,
-      "strategy": "MACD Crossover",
-      "composite_score": 61.01,
-      "holding_days": 9,
-      "confidence": "HIGH",
-      "confidence_score": 5,
-      "max_price": 2054.0,
-      "min_price": 1989.0
-    },
     {
       "ticker": "BTRW.L",
       "entry_date": "2026-12-11",
@@ -28,7 +12,7 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 4,
+      "holding_days": 5,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
@@ -44,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
@@ -60,10 +44,10 @@
       "take_profit": 320.88,
       "strategy": "Stochastic Oscillator",
       "composite_score": 47.5,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "MEDIUM",
       "confidence_score": 2,
-      "max_price": 309.79998779296875,
+      "max_price": 313.6000061035156,
       "min_price": 306.8
     },
     {
@@ -76,11 +60,11 @@
       "take_profit": 4800.79,
       "strategy": "Stochastic Oscillator",
       "composite_score": 39.0,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 4447.0,
-      "min_price": 4430.0
+      "min_price": 4392.14013671875
     },
     {
       "ticker": "EZJ.L",
@@ -92,11 +76,27 @@
       "take_profit": 727.11,
       "strategy": "52-Week High Momentum",
       "composite_score": 34.97,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 695.8,
-      "min_price": 695.8
+      "min_price": 695.4000244140625
+    },
+    {
+      "ticker": "DCC.L",
+      "entry_date": "2026-12-21",
+      "entry_price": 6470.0,
+      "qty": 1.4177,
+      "notional": 9172.21,
+      "stop_loss": 6372.95,
+      "take_profit": 6664.1,
+      "strategy": "52-Week High Momentum",
+      "composite_score": 26.51,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 3,
+      "max_price": 6470.0,
+      "min_price": 6470.0
     }
   ],
   "closed_trades": [
@@ -1335,6 +1335,18 @@
       "pnl": -303.07,
       "pnl_pct": -3.66,
       "exit_reason": "stop_loss"
+    },
+    {
+      "ticker": "HSX.L",
+      "strategy": "MACD Crossover",
+      "entry_date": "2026-12-04",
+      "exit_date": "2026-12-21",
+      "entry_price": 1997.0,
+      "exit_price": 2046.0,
+      "qty": 4.5136,
+      "pnl": 221.17,
+      "pnl_pct": 2.45,
+      "exit_reason": "max_hold"
     }
   ],
   "equity_history": [
@@ -2761,7 +2773,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-21",
+      "equity": NaN,
+      "cash": 482.75,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-18"
+  "last_run_date": "2026-12-21"
 }
