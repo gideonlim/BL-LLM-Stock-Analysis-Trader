@@ -12,7 +12,7 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
@@ -28,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
@@ -44,10 +44,10 @@
       "take_profit": 320.88,
       "strategy": "Stochastic Oscillator",
       "composite_score": 47.5,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "MEDIUM",
       "confidence_score": 2,
-      "max_price": 313.6000061035156,
+      "max_price": 318.6000061035156,
       "min_price": 306.8
     },
     {
@@ -60,10 +60,10 @@
       "take_profit": 4800.79,
       "strategy": "Stochastic Oscillator",
       "composite_score": 39.0,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 4447.0,
+      "max_price": 4481.0,
       "min_price": 4392.14013671875
     },
     {
@@ -76,7 +76,7 @@
       "take_profit": 727.11,
       "strategy": "52-Week High Momentum",
       "composite_score": 34.97,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 695.8,
@@ -92,10 +92,10 @@
       "take_profit": 6664.1,
       "strategy": "52-Week High Momentum",
       "composite_score": 26.51,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "MEDIUM",
       "confidence_score": 3,
-      "max_price": 6470.0,
+      "max_price": 6475.0,
       "min_price": 6470.0
     }
   ],
@@ -2781,7 +2781,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-22",
+      "equity": NaN,
+      "cash": 482.75,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-21"
+  "last_run_date": "2026-12-22"
 }
