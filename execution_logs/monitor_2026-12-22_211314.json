@@ -1,0 +1,54 @@
+{
+  "monitored_at": "2026-12-22T21:13:14",
+  "positions_checked": 4,
+  "orphaned": 4,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "BROS",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "BROS missing stop loss leg. P&L: +0.1%",
+      "action_taken": "DRY RUN: would place OCO with SL=$30.66 and TP=$35.5",
+      "current_price": 32.27,
+      "entry_price": 32.24,
+      "pnl_pct": 0.09,
+      "timestamp": "2026-12-22T21:13:12"
+    },
+    {
+      "ticker": "CARR",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "CARR missing stop loss leg. P&L: +0.0%",
+      "action_taken": "DRY RUN: would place OCO with SL=$47.38 and TP=$54.86",
+      "current_price": 49.87,
+      "entry_price": 49.87,
+      "pnl_pct": 0.0,
+      "timestamp": "2026-12-22T21:13:13"
+    },
+    {
+      "ticker": "SW",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "SW missing stop loss leg. P&L: -0.3%",
+      "action_taken": "DRY RUN: would place OCO with SL=$36.24 and TP=$41.97",
+      "current_price": 38.15,
+      "entry_price": 38.25,
+      "pnl_pct": -0.26,
+      "timestamp": "2026-12-22T21:13:13"
+    },
+    {
+      "ticker": "TRV",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "TRV missing stop loss leg. P&L: -0.1%",
+      "action_taken": "DRY RUN: would place OCO with SL=$364.56 and TP=$422.13",
+      "current_price": 383.75,
+      "entry_price": 384.07,
+      "pnl_pct": -0.08,
+      "timestamp": "2026-12-22T21:13:14"
+    }
+  ]
+}
