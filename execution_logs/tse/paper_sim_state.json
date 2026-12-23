@@ -3,22 +3,6 @@
   "cash": NaN,
   "positions": [
     {
-      "ticker": "6503.T",
-      "entry_date": "2026-12-11",
-      "entry_price": 4712.0,
-      "qty": NaN,
-      "notional": NaN,
-      "stop_loss": 4328.44,
-      "take_profit": 5287.34,
-      "strategy": "ADX Trend Following",
-      "composite_score": 46.31,
-      "holding_days": 7,
-      "confidence": "HIGH",
-      "confidence_score": 4,
-      "max_price": 5146.0,
-      "min_price": 4712.0
-    },
-    {
       "ticker": "8304.T",
       "entry_date": "2026-12-11",
       "entry_price": 2746.5,
@@ -28,7 +12,7 @@
       "take_profit": 3119.47,
       "strategy": "VWAP Trend",
       "composite_score": 39.8,
-      "holding_days": 7,
+      "holding_days": 8,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 2771.0,
@@ -44,7 +28,7 @@
       "take_profit": 1812.18,
       "strategy": "52-Week High Momentum",
       "composite_score": 31.33,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 1586.0,
@@ -60,7 +44,7 @@
       "take_profit": NaN,
       "strategy": "ADX Trend Following",
       "composite_score": 49.75,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": NaN,
@@ -76,10 +60,10 @@
       "take_profit": 2633.42,
       "strategy": "ADX Trend Following",
       "composite_score": 58.57,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 2528.0,
+      "max_price": 2580.0,
       "min_price": 2528.0
     },
     {
@@ -92,7 +76,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 38.4,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": NaN,
@@ -1635,6 +1619,18 @@
       "pnl": NaN,
       "pnl_pct": 4.21,
       "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "6503.T",
+      "strategy": "ADX Trend Following",
+      "entry_date": "2026-12-11",
+      "exit_date": "2026-12-23",
+      "entry_price": 4712.0,
+      "exit_price": 5287.34,
+      "qty": NaN,
+      "pnl": NaN,
+      "pnl_pct": 12.21,
+      "exit_reason": "take_profit"
     }
   ],
   "equity_history": [
@@ -3069,7 +3065,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-23",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 5,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-22"
+  "last_run_date": "2026-12-23"
 }
