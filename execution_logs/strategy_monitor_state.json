@@ -31,15 +31,15 @@
     "strategy": "MACD Crossover",
     "state": "SUSPENDED",
     "prev_state": "SUSPENDED",
-    "rolling_sharpe": -0.0523,
-    "rolling_win_rate": 0.5,
+    "rolling_sharpe": -0.1614,
+    "rolling_win_rate": 0.4,
     "baseline_win_rate": 0.0,
     "consec_losses": 3,
-    "mean_r": 0.1583,
+    "mean_r": 0.078,
     "strategy_drawdown_pct": 11.32,
-    "closed_trades": 6,
+    "closed_trades": 5,
     "last_transition": "2026-12-16T07:25:11",
-    "note": "rolling Sharpe -0.05 < 0.0"
+    "note": "rolling Sharpe -0.16 < 0.0"
   },
   "Stochastic Oscillator": {
     "strategy": "Stochastic Oscillator",
