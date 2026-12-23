@@ -1,6 +1,6 @@
 {
   "starting_equity": 50000.0,
-  "cash": 482.7478840259555,
+  "cash": 467.329338201298,
   "positions": [
     {
       "ticker": "BTRW.L",
@@ -12,7 +12,7 @@
       "take_profit": 347.15,
       "strategy": "VWAP Trend",
       "composite_score": 90.52,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 289.0,
@@ -28,27 +28,11 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 4,
+      "holding_days": 5,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
       "min_price": NaN
-    },
-    {
-      "ticker": "MNG.L",
-      "entry_date": "2026-12-17",
-      "entry_price": 306.8,
-      "qty": 27.6235,
-      "notional": 8474.9,
-      "stop_loss": 297.41,
-      "take_profit": 320.88,
-      "strategy": "Stochastic Oscillator",
-      "composite_score": 47.5,
-      "holding_days": 3,
-      "confidence": "MEDIUM",
-      "confidence_score": 2,
-      "max_price": 318.6000061035156,
-      "min_price": 306.8
     },
     {
       "ticker": "BATS.L",
@@ -60,10 +44,10 @@
       "take_profit": 4800.79,
       "strategy": "Stochastic Oscillator",
       "composite_score": 39.0,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 4481.0,
+      "max_price": 4536.0,
       "min_price": 4392.14013671875
     },
     {
@@ -76,10 +60,10 @@
       "take_profit": 727.11,
       "strategy": "52-Week High Momentum",
       "composite_score": 34.97,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 695.8,
+      "max_price": 696.2000122070312,
       "min_price": 695.4000244140625
     },
     {
@@ -92,11 +76,27 @@
       "take_profit": 6664.1,
       "strategy": "52-Week High Momentum",
       "composite_score": 26.51,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "MEDIUM",
       "confidence_score": 3,
       "max_price": 6475.0,
       "min_price": 6470.0
+    },
+    {
+      "ticker": "UU.L",
+      "entry_date": "2026-12-23",
+      "entry_price": 1519.0,
+      "qty": 5.8455,
+      "notional": 8879.26,
+      "stop_loss": 1488.32,
+      "take_profit": 1626.39,
+      "strategy": "Stochastic Oscillator",
+      "composite_score": 33.18,
+      "holding_days": 0,
+      "confidence": "HIGH",
+      "confidence_score": 4,
+      "max_price": 1519.0,
+      "min_price": 1519.0
     }
   ],
   "closed_trades": [
@@ -1347,6 +1347,18 @@
       "pnl": 221.17,
       "pnl_pct": 2.45,
       "exit_reason": "max_hold"
+    },
+    {
+      "ticker": "MNG.L",
+      "strategy": "Stochastic Oscillator",
+      "entry_date": "2026-12-17",
+      "exit_date": "2026-12-23",
+      "entry_price": 306.8,
+      "exit_price": 320.88,
+      "qty": 27.6235,
+      "pnl": 388.94,
+      "pnl_pct": 4.59,
+      "exit_reason": "take_profit"
     }
   ],
   "equity_history": [
@@ -2789,7 +2801,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-23",
+      "equity": NaN,
+      "cash": 467.33,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-22"
+  "last_run_date": "2026-12-23"
 }
