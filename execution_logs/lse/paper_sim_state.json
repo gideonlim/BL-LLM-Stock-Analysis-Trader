@@ -12,7 +12,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 58.08,
-      "holding_days": 8,
+      "holding_days": 9,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": NaN,
@@ -28,7 +28,7 @@
       "take_profit": 4800.79,
       "strategy": "Stochastic Oscillator",
       "composite_score": 39.0,
-      "holding_days": 7,
+      "holding_days": 8,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 4536.0,
@@ -44,7 +44,7 @@
       "take_profit": 727.11,
       "strategy": "52-Week High Momentum",
       "composite_score": 34.97,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 696.2000122070312,
@@ -60,7 +60,7 @@
       "take_profit": 6664.1,
       "strategy": "52-Week High Momentum",
       "composite_score": 26.51,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "MEDIUM",
       "confidence_score": 3,
       "max_price": 6480.0,
@@ -76,11 +76,11 @@
       "take_profit": 1626.39,
       "strategy": "Stochastic Oscillator",
       "composite_score": 33.18,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 4,
       "max_price": 1525.0,
-      "min_price": 1519.0
+      "min_price": 1514.0
     },
     {
       "ticker": "BLND.L",
@@ -92,11 +92,11 @@
       "take_profit": 468.78,
       "strategy": "ADX Trend Following",
       "composite_score": 55.37,
-      "holding_days": 0,
+      "holding_days": 1,
       "confidence": "HIGH",
       "confidence_score": 5,
       "max_price": 444.0,
-      "min_price": 444.0
+      "min_price": 443.20001220703125
     }
   ],
   "closed_trades": [
@@ -2845,7 +2845,15 @@
       "num_positions": 6,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-29",
+      "equity": NaN,
+      "cash": 462.76,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-28"
+  "last_run_date": "2026-12-29"
 }
