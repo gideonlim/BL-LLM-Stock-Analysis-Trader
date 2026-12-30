@@ -12,10 +12,10 @@
       "take_profit": 2633.42,
       "strategy": "ADX Trend Following",
       "composite_score": 58.57,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 2600.0,
+      "max_price": 2625.5,
       "min_price": 2528.0
     },
     {
@@ -28,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 38.4,
-      "holding_days": 5,
+      "holding_days": 6,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": NaN,
@@ -44,10 +44,10 @@
       "take_profit": 4523.22,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 28.04,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 4319.0,
+      "max_price": 4368.0,
       "min_price": 4298.0
     },
     {
@@ -60,11 +60,11 @@
       "take_profit": 2788.43,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 34.02,
-      "holding_days": 1,
+      "holding_days": 2,
       "confidence": "MEDIUM",
       "confidence_score": 3,
       "max_price": 2697.0,
-      "min_price": 2697.0
+      "min_price": 2691.5
     }
   ],
   "closed_trades": [
@@ -3137,7 +3137,15 @@
       "num_positions": 4,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-30",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 4,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-29"
+  "last_run_date": "2026-12-30"
 }
