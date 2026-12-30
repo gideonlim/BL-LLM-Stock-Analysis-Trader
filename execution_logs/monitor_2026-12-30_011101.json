@@ -1,0 +1,21 @@
+{
+  "monitored_at": "2026-12-30T01:11:01",
+  "positions_checked": 5,
+  "orphaned": 1,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "DBX",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "DBX missing stop loss leg. P&L: -0.4%",
+      "action_taken": "DRY RUN: would place OCO with SL=$33.93 and TP=$39.29",
+      "current_price": 35.72,
+      "entry_price": 35.88,
+      "pnl_pct": -0.45,
+      "timestamp": "2026-12-30T01:11:01"
+    }
+  ]
+}
