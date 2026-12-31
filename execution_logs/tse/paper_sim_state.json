@@ -12,10 +12,10 @@
       "take_profit": 2633.42,
       "strategy": "ADX Trend Following",
       "composite_score": 58.57,
-      "holding_days": 7,
+      "holding_days": 8,
       "confidence": "HIGH",
       "confidence_score": 4,
-      "max_price": 2625.5,
+      "max_price": 2631.5,
       "min_price": 2528.0
     },
     {
@@ -28,7 +28,7 @@
       "take_profit": NaN,
       "strategy": "VWAP Trend",
       "composite_score": 38.4,
-      "holding_days": 6,
+      "holding_days": 7,
       "confidence": "MEDIUM",
       "confidence_score": 2,
       "max_price": NaN,
@@ -44,10 +44,10 @@
       "take_profit": 4523.22,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 28.04,
-      "holding_days": 3,
+      "holding_days": 4,
       "confidence": "HIGH",
       "confidence_score": 5,
-      "max_price": 4368.0,
+      "max_price": 4384.0,
       "min_price": 4298.0
     },
     {
@@ -60,11 +60,43 @@
       "take_profit": 2788.43,
       "strategy": "Momentum (Rate of Change)",
       "composite_score": 34.02,
-      "holding_days": 2,
+      "holding_days": 3,
       "confidence": "MEDIUM",
       "confidence_score": 3,
-      "max_price": 2697.0,
+      "max_price": 2707.5,
       "min_price": 2691.5
+    },
+    {
+      "ticker": "6902.T",
+      "entry_date": "2026-12-31",
+      "entry_price": 2115.5,
+      "qty": NaN,
+      "notional": NaN,
+      "stop_loss": 2074.46,
+      "take_profit": 2218.1,
+      "strategy": "Momentum (Rate of Change)",
+      "composite_score": 43.71,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 3,
+      "max_price": 2115.5,
+      "min_price": 2115.5
+    },
+    {
+      "ticker": "7012.T",
+      "entry_date": "2026-12-31",
+      "entry_price": 2047.0,
+      "qty": NaN,
+      "notional": NaN,
+      "stop_loss": 1941.37,
+      "take_profit": 2205.44,
+      "strategy": "Momentum (Rate of Change)",
+      "composite_score": 37.3,
+      "holding_days": 0,
+      "confidence": "MEDIUM",
+      "confidence_score": 3,
+      "max_price": 2047.0,
+      "min_price": 2047.0
     }
   ],
   "closed_trades": [
@@ -3145,7 +3177,15 @@
       "num_positions": 4,
       "total_pnl": NaN,
       "total_pnl_pct": NaN
+    },
+    {
+      "date": "2026-12-31",
+      "equity": NaN,
+      "cash": NaN,
+      "num_positions": 6,
+      "total_pnl": NaN,
+      "total_pnl_pct": NaN
     }
   ],
-  "last_run_date": "2026-12-30"
+  "last_run_date": "2026-12-31"
 }
