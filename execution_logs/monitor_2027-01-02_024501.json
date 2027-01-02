@@ -1,0 +1,54 @@
+{
+  "monitored_at": "2027-01-02T02:45:01",
+  "positions_checked": 4,
+  "orphaned": 1,
+  "stale": 0,
+  "emergency": 0,
+  "actions_taken": 0,
+  "alerts": [
+    {
+      "ticker": "BROS",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "BROS exceeded max hold period (10 days). P&L: -2.1%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 31.565,
+      "entry_price": 32.24,
+      "pnl_pct": -2.09,
+      "timestamp": "2027-01-02T02:45:00"
+    },
+    {
+      "ticker": "DBX",
+      "type": "orphaned",
+      "severity": "warning",
+      "message": "DBX missing stop loss leg. P&L: -0.8%",
+      "action_taken": "DRY RUN: would place OCO with SL=$33.8 and TP=$39.14",
+      "current_price": 35.58,
+      "entry_price": 35.88,
+      "pnl_pct": -0.84,
+      "timestamp": "2027-01-02T02:45:00"
+    },
+    {
+      "ticker": "SW",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "SW exceeded max hold period (10 days). P&L: -2.2%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 37.41,
+      "entry_price": 38.25,
+      "pnl_pct": -2.2,
+      "timestamp": "2027-01-02T02:45:01"
+    },
+    {
+      "ticker": "TRV",
+      "type": "time_exit",
+      "severity": "warning",
+      "message": "TRV exceeded max hold period (10 days). P&L: -0.3%",
+      "action_taken": "DRY RUN: would close stale position",
+      "current_price": 383.02,
+      "entry_price": 384.07,
+      "pnl_pct": -0.27,
+      "timestamp": "2027-01-02T02:45:01"
+    }
+  ]
+}
